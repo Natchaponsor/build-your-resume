@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 76" width="844" height="76" role="img" aria-label="Rebuild, HR review, Tailor, Polish, Cover letter" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <rect x="2" y="2" width="144" height="72" rx="8" fill="#e3eefc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="74" y="33" font-size="17" font-weight="600" fill="#10294d">Rebuild</text>
+  <text x="74" y="55" font-size="14" fill="#10294d">master resume</text>
+  <path d="M151 38h19m-6 -5l6 5l-6 5" fill="none" stroke="#6e7781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="2" width="144" height="72" rx="8" fill="#e3eefc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="248" y="33" font-size="17" font-weight="600" fill="#10294d">HR review</text>
+  <text x="248" y="55" font-size="14" fill="#10294d">what's weak</text>
+  <path d="M325 38h19m-6 -5l6 5l-6 5" fill="none" stroke="#6e7781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="350" y="2" width="144" height="72" rx="8" fill="#e3eefc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="422" y="33" font-size="17" font-weight="600" fill="#10294d">Tailor</text>
+  <text x="422" y="55" font-size="14" fill="#10294d">fit to one job</text>
+  <path d="M499 38h19m-6 -5l6 5l-6 5" fill="none" stroke="#6e7781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="524" y="2" width="144" height="72" rx="8" fill="#e3eefc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="596" y="33" font-size="17" font-weight="600" fill="#10294d">Polish</text>
+  <text x="596" y="55" font-size="14" fill="#10294d">clean layout</text>
+  <path d="M673 38h19m-6 -5l6 5l-6 5" fill="none" stroke="#6e7781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="698" y="2" width="144" height="72" rx="8" fill="#e3eefc" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="770" y="44" font-size="17" font-weight="600" fill="#10294d">Cover letter</text>
+</svg>

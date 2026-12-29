@@ -6,10 +6,7 @@ One rule runs through all of it: **nothing is invented**. The skills reword, reo
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["<b>Rebuild</b><br/>master resume"] --> B["<b>HR review</b><br/>what's weak"] --> C["<b>Tailor</b><br/>fit to one job"] --> D["<b>Polish</b><br/>clean layout"] --> E["<b>Cover letter</b>"]
-```
+![Rebuild (master resume), then HR review (what's weak), then Tailor (fit to one job), then Polish (clean layout), then Cover letter](assets/workflow.svg)
 
 These are the main steps. The workflow also compares you to the role, helps you find real numbers, checks the format for ATS and saves your versions. See [what happens at each step](#what-happens-at-each-step).
 
