@@ -6,9 +6,9 @@ One rule runs through all of it: **nothing is invented**. The skills reword, reo
 
 ## How it works
 
-![Rebuild (master resume), then HR review (what's weak), then Tailor (fit to one job), then Polish (clean layout), then Cover letter](assets/workflow.svg)
+![Rebuild (master resume), then Review (weak spots, missing numbers and ATS check), then Tailor (fit to one job), then Polish (clean layout), then Cover letter](assets/workflow.svg)
 
-These are the main steps. The workflow also compares you to the role, helps you find real numbers, checks the format for ATS and saves your versions. See [what happens at each step](#what-happens-at-each-step).
+These are the main steps. The workflow also compares you to the role and saves your versions. See [what happens at each step](#what-happens-at-each-step).
 
 ## Quick start
 
