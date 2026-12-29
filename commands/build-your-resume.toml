@@ -1,0 +1,6 @@
+description = "Start the guided resume workflow"
+prompt = """
+Activate the build-your-resume skill and follow it from Step 1.
+
+What the person asked for (this may be empty): {{args}}
+"""

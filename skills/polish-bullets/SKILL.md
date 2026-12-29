@@ -1,6 +1,7 @@
 ---
 name: polish-bullets
-description: Tighten resume bullet wording and fix the layout, so every two-line bullet fills its second line, nothing spills onto a third line and the page count stays the same. Use when someone says "polish my bullets", "tighten my resume", "fix the spacing on my resume", "this bullet runs onto a third line", "my resume spills onto a second page", or after a resume has been tailored. It changes wording and fit, not the facts or which job the resume targets.
+description: Tighten resume bullet wording and fix the layout, so every two-line bullet fills its second line, nothing spills onto a third line and the page count stays the same. Use when someone says "polish my bullets", "polish my resume", "tighten my resume", "clean up the wording", "shorten my bullets", "proofread my resume", "fix the spacing", "fix the formatting", "make it fit on one page", "this bullet is too long" or "my resume spills onto a second page". It changes wording and fit, not the facts or which job the resume targets.
+user-invocable: false
 ---
 
 # Polish Bullets
@@ -24,7 +25,7 @@ soffice --headless --convert-to pdf resume.docx
 python3 "${CLAUDE_PLUGIN_ROOT}/skills/rebuild-resume/scripts/line_fill.py" resume.pdf
 ```
 
-- **If the path above was not filled in** (for example in claude.ai), look for `../rebuild-resume/scripts/line_fill.py` next to this skill's folder.
+- **If the path above was not filled in** (for example in claude.ai or Gemini), look for `../rebuild-resume/scripts/line_fill.py` next to this skill's folder.
 - **If the script is not there**, the rebuild-resume skill is not installed. Say so, render the PDF pages as images and check the bullets by eye. Tell the person that the fit was not measured.
 - **If LibreOffice (`soffice`) is missing**, ask the person to save the file as a PDF from Word and share it.
 - **If they only have a PDF or text**, tighten the wording, and say that the line fit can only be checked in their Word file.

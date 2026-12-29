@@ -1,6 +1,7 @@
 ---
 name: hr-review
-description: Review a resume the way a recruiter and an applicant tracking system (ATS) would, for a named industry, role type or job posting. Reports keyword coverage, what stands out in a 6 to 10 second scan, red flags, unsupported claims, a ranked fix list and a fit score. Use when someone asks "review my resume", "would I get an interview", "is my resume ATS friendly", "score my resume for this job" or "what is wrong with my resume". It gives feedback only and never rewrites the resume.
+description: Review a resume the way a recruiter would, for a named industry, role type or job posting. Reports coverage of the job's needs, what stands out in a 6 to 10 second scan, red flags, unsupported claims, a ranked fix list and a fit score. Use when someone says "review my resume", "check my resume", "critique my resume", "give me feedback on my resume", "what do you think of my resume", "score my resume", "rate my resume", "roast my resume", "would I get an interview", "am I a good fit for this job", "should I apply" or "what is wrong with my resume". It gives feedback only and never rewrites the resume.
+user-invocable: false
 ---
 
 # HR Review
@@ -22,7 +23,7 @@ You need the resume (.docx, .pdf or text) and one target: a job posting, a role 
 
 If a posting link does not open or shows only part of the text, ask for the pasted text or a screenshot. Do not guess what the posting says.
 
-With only a role type or industry, use the skills that such roles commonly ask for. Label the list "Common expectations, not from a posting".
+With only a role type or industry, use the skills that such roles commonly ask for. Label the list "Common expectations, not from a posting". If there is a benchmark-role report for this role, use its common patterns and counts instead, and name it as the source. When there is a posting, score against the posting only, and mention the benchmark separately.
 
 ## Step 2: Check how software reads it
 
@@ -32,6 +33,8 @@ Extract the plain text (`pdftotext -layout resume.pdf -`, or read the .docx text
 - Is anything important inside a text box, table, image, or page header or footer? Some systems skip these.
 - Are section names standard, such as Experience, Education and Skills?
 - Is each date in one consistent format?
+
+If the resume-ats-optimizer skill is installed, use its `ats_check.py` script for this step and Step 3, but do not change the file.
 
 Real systems differ, and many only sort or search resumes for a person to read. Call this an estimate, never a pass or fail.
 
@@ -85,11 +88,13 @@ Keep it to about one page, in this order:
 3. **10-second scan**
 4. **Red flags**
 5. **Claims to check**
-6. **Fix list:** at most 5 items, most important first. End each one with who handles it: tailor-resume, polish-bullets, or "you" when only the person has the missing fact.
+6. **Fix list:** at most 5 items, most important first. End each one with who handles it: tailor-resume, resume-quantifier, resume-ats-optimizer, polish-bullets, or "you" when only the person has the missing fact.
 
 ## Next step
 
 - Coverage, focus or order problems for a specific job: **tailor-resume**
+- Weak or missing numbers: **resume-quantifier**
+- Format problems or missing key terms: **resume-ats-optimizer**
 - Vague wording, short second lines or bullets that spill over: **polish-bullets**
 - Conflicting versions or missing jobs: **rebuild-resume**
 

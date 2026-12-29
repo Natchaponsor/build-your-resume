@@ -1,6 +1,7 @@
 ---
 name: cover-letter
-description: Write a one-page cover letter from a tailored resume and a job posting, in the person's own voice, with no invented claims. Use when someone says "write a cover letter", "draft a letter for this job", "I need a cover letter to go with my resume", or asks to fix or shorten a cover letter they have. This is the last step of the resume journey, after tailor-resume and polish-bullets.
+description: Write a one-page cover letter from a tailored resume and a job posting, in the person's own voice, with no invented claims. Use when someone says "write a cover letter", "I need a cover letter", "draft a letter for this job", "write a letter to the hiring manager", "do I need a cover letter", "fix my cover letter", "shorten my cover letter" or "make my cover letter sound like me". Works best after the resume has been tailored.
+user-invocable: false
 ---
 
 # Cover Letter
@@ -60,4 +61,4 @@ Go through the letter one sentence at a time and match each claim to its source.
 
 ## Next step
 
-The set is complete: resume and letter for one job. For the next posting, go back to **tailor-resume** with the same baseline. To add a new job or project to the baseline, use **rebuild-resume**.
+The set is complete: resume and letter for one job. Offer to save both with **resume-version-manager**, so it is clear later which files went where. For the next posting, go back to **tailor-resume** with the same baseline. To add a new job or project to the baseline, use **rebuild-resume**.

@@ -1,6 +1,7 @@
 ---
 name: tailor-resume
-description: Tailor an existing resume to one job posting, given as a link, pasted text or screenshot. Finds what the role cares about, then rewords, reorders and trims the resume to match without inventing anything. Use when someone says "tailor my resume for this role", "fit my resume to this job", "customize my resume for this company", or shares a job posting along with a resume. For feedback without changes, use hr-review. To merge several old resumes first, use rebuild-resume.
+description: Tailor an existing resume to one job posting, given as a link, pasted text or screenshot. Finds what the role cares about, then rewords, reorders and trims the resume to match without inventing anything. Use when someone says "tailor my resume", "customize my resume for this company", "fit my resume to this job", "match my resume to this posting", "adjust my resume for this role", "target my resume" or "make a version for this job". For feedback without changes, use hr-review. To merge several old resumes first, use rebuild-resume.
+user-invocable: false
 ---
 
 # Tailor Resume
@@ -29,7 +30,7 @@ Pull out:
 
 ## Step 2: Match the resume to the role
 
-If there is no baseline yet, or there are several competing versions, suggest rebuild-resume first. If an hr-review report exists for this posting, start from its fix list.
+If there is no baseline yet, or there are several competing versions, suggest rebuild-resume first. If an hr-review report exists for this posting, start from its fix list. If there is a benchmark-role report, use it only to choose between true facts that fit the posting equally well. The posting always wins.
 
 For each priority, find the bullet that proves it best and mark the match as strong, partial or missing. Then write the main story in one or two sentences: why this person makes sense for this job.
 
@@ -63,4 +64,4 @@ Before you deliver, compare every number, title, date and employer with the base
 
 ## Next step
 
-Suggest **polish-bullets** next, since new wording changes the line breaks. Then use **cover-letter** for the same posting, and pass along the gaps from Step 4. To check the result first, run **hr-review** again and compare the scores.
+Suggest **resume-ats-optimizer** to check the format and key terms, then **polish-bullets**, since new wording changes the line breaks. Then use **cover-letter** for the same posting, and pass along the gaps from Step 4. To check the result first, run **hr-review** again and compare the scores.

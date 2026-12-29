@@ -1,6 +1,7 @@
 ---
 name: rebuild-resume
-description: Merge old resume versions and new experience into one baseline resume, as a one-page .docx on the person's own Word template. Use when someone wants only this step and says "merge my old resumes", "make a new baseline resume", "add my new job to my resume", or when build-your-resume reaches it. For guided help from start to finish, use build-your-resume. To fit an existing resume to a job posting, use tailor-resume.
+description: Merge old resume versions and new experience into one baseline resume, as a one-page .docx on the person's own Word template. Use when someone wants only this step and says "merge my old resumes", "combine these resumes", "make a master resume", "make a new baseline resume", "put my resume in this template" or "turn these versions into one", or when build-your-resume reaches it. For a general request such as rebuilding or updating a resume, use build-your-resume. To fit a resume to a job posting, use tailor-resume.
+user-invocable: false
 ---
 
 # Rebuild Resume
@@ -23,13 +24,14 @@ Ask for, or find in the files they shared:
 2. New experience since the last version: role, company, dates, what they built or led, and any numbers.
 3. Target focus: the kind of role and industry the baseline should lean toward.
 4. A Word template to copy the layout from: their best recent .docx, another file they like, or the sample at `${CLAUDE_PLUGIN_ROOT}/examples/resume-template.docx`. If none of these is available, use a clean one-column layout.
-5. Page limit (one page by default) and contact details for the header.
+5. Findings from benchmark-role, if there are any. Use them to choose which true facts to lead with, never as facts about the person.
+6. Page limit (one page by default) and contact details for the header.
 
 Read every version. For PDFs, use `pdftotext`. For .docx files, use `pandoc`, or unzip the file and read `word/document.xml`.
 
 ## Step 2: Build a fact bank
 
-Make a working list of every bullet from every version, grouped by role. Do not show it unless asked. For each bullet, record:
+Make a working list of every bullet from every version, grouped by role. If there is already a `fact-bank.md`, start from it. Do not show the list unless asked, but offer to save it at the end with resume-version-manager. For each bullet, record:
 
 - the text
 - which file it came from and that file's date
@@ -116,4 +118,4 @@ To fill a short line, add a real detail from the fact bank, such as scope, metho
 
 ## Next step
 
-Suggest **hr-review** to see how the baseline reads to a recruiter. After that come tailor-resume for a specific posting, polish-bullets for the final layout, and cover-letter.
+Suggest **hr-review** to see how the baseline reads to a recruiter. After that come resume-quantifier for missing numbers, tailor-resume for a specific posting, resume-ats-optimizer, polish-bullets for the final layout, and cover-letter.
