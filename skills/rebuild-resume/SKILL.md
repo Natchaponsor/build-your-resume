@@ -1,6 +1,6 @@
 ---
 name: rebuild-resume
-description: Merge old resume versions and new experience into one baseline resume, as a one-page .docx on the person's own Word template. Use when someone says "rebuild my resume", "make a new baseline resume", "update my resume with my new job", or shares several old resumes to combine into one. This is the first step of the resume journey. To fit an existing resume to a job posting, use tailor-resume instead.
+description: Merge old resume versions and new experience into one baseline resume, as a one-page .docx on the person's own Word template. Use when someone wants only this step and says "merge my old resumes", "make a new baseline resume", "add my new job to my resume", or when build-your-resume reaches it. For guided help from start to finish, use build-your-resume. To fit an existing resume to a job posting, use tailor-resume.
 ---
 
 # Rebuild Resume
@@ -22,7 +22,7 @@ Ask for, or find in the files they shared:
 1. Past resume versions (.docx or .pdf). More versions are better, since each one may hold a stronger wording of the same bullet.
 2. New experience since the last version: role, company, dates, what they built or led, and any numbers.
 3. Target focus: the kind of role and industry the baseline should lean toward.
-4. A Word template to copy the layout from, usually their best recent .docx. If they have none, use a clean one-column layout.
+4. A Word template to copy the layout from: their best recent .docx, another file they like, or the sample at `${CLAUDE_PLUGIN_ROOT}/examples/resume-template.docx`. If none of these is available, use a clean one-column layout.
 5. Page limit (one page by default) and contact details for the header.
 
 Read every version. For PDFs, use `pdftotext`. For .docx files, use `pandoc`, or unzip the file and read `word/document.xml`.

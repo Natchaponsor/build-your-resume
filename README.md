@@ -1,24 +1,12 @@
 # Build Your Resume
 
-Five free Claude skills that cover the whole resume journey, from a pile of old versions to a tailored resume and a cover letter. They work in Claude Code and in claude.ai.
+A free, guided resume workflow for Claude. Type `/build-your-resume`, answer a few questions, and go from old resumes to a finished one that fits the job, with a cover letter if you want it. It works in Claude Code and in claude.ai.
 
-One rule runs through all of them: **nothing is invented**. The skills reword, reorder and trim what you give them. When a fact is missing, they ask.
+One rule runs through all of it: **nothing is invented**. The skills reword, reorder and trim what you give them. When a fact is missing, they ask.
 
-## The journey
+## Quick start
 
-| Order | Skill | What it does |
-|---|---|---|
-| 1 | `rebuild-resume` | Merges old resume versions and new experience into one baseline .docx, on your own Word template |
-| 2 | `hr-review` | Reads the resume like a recruiter and an applicant tracking system, then ranks what to fix. It never rewrites. |
-| 3 | `tailor-resume` | Fits the baseline to one job posting |
-| 4 | `polish-bullets` | Tightens the bullets and makes them fill their lines without adding a page |
-| 5 | `cover-letter` | Writes a one-page letter from the tailored resume and the posting |
-
-You can start anywhere. If you already have a resume you like, begin with `hr-review`. For each new job, repeat steps 3 to 5 with the same baseline.
-
-## Install in Claude Code
-
-Run these inside Claude Code:
+Run these inside Claude Code, one at a time:
 
 ```
 /plugin marketplace add Natchaponsor/build-your-resume
@@ -28,23 +16,58 @@ Run these inside Claude Code:
 /plugin install build-your-resume@build-your-resume
 ```
 
-If the skills do not show up, run `/reload-plugins` or start a new session.
-
-Then ask in your own words, or call a skill by name:
+Then open a folder with your resume files and type:
 
 ```
-/build-your-resume:hr-review
+/build-your-resume
 ```
 
-### Tools for the layout check
+If the command does not show up, run `/reload-plugins` or start a new session.
 
-`rebuild-resume` and `polish-bullets` measure how full each bullet line is. On your own computer, that needs:
+## What happens
 
-- **Python 3**
-- **Poppler**, which includes `pdftotext`. macOS: `brew install poppler`. Debian or Ubuntu: `sudo apt install poppler-utils`.
-- **LibreOffice**, to turn a .docx into a PDF. You can skip it and save the PDF from Word yourself.
+1. **Quick picks.** Do you have a job posting? Which template do you want: your old resume, the sample one or another file? Is there anything new to add?
+2. **Your notes.** You type your target role and any new achievements in the chat. Rough notes are fine.
+3. **The route.** It picks a path based on your answers and runs each step:
 
-The other skills do not need any of these.
+   | You have | What it runs |
+   |---|---|
+   | Old versions or new work, and a posting | Rebuild, HR review, tailor, polish |
+   | Old versions or new work, no posting | Rebuild, HR review, polish |
+   | One resume and a posting | HR review, tailor, polish |
+   | One resume, no posting | HR review, polish |
+
+4. **Your check.** It stops for you to approve the baseline draft and to answer questions about missing or conflicting facts.
+5. **The finished files.** It shows the resume in the chat where the app supports it, along with the Word file.
+6. **Cover letter.** It asks if you want one.
+
+## What you need
+
+**To start:** Claude Code, or a claude.ai account with code execution turned on. The skills themselves need nothing else.
+
+**For the layout check and PDF preview in Claude Code:** three free tools. Without them the workflow still runs, but it can't measure how your bullets fit or show a preview.
+
+| Tool | What it is for | macOS (Homebrew) | Debian or Ubuntu |
+|---|---|---|---|
+| Python 3 | Runs the line checker | `brew install python` | `sudo apt install python3` |
+| Poppler | Reads the PDF | `brew install poppler` | `sudo apt install poppler-utils` |
+| LibreOffice | Turns the .docx into a PDF | `brew install --cask libreoffice` | `sudo apt install libreoffice` |
+
+The macOS commands use [Homebrew](https://brew.sh). You do not need Microsoft Word to run the workflow, but open the final file in Word once before you send it.
+
+## The skills
+
+`/build-your-resume` runs these for you. You can also run any of them alone, such as `/build-your-resume:hr-review`.
+
+| Order | Skill | What it does |
+|---|---|---|
+| 1 | `rebuild-resume` | Merges old resume versions and new experience into one baseline .docx, on your own Word template |
+| 2 | `hr-review` | Reads the resume like a recruiter and an applicant tracking system, then ranks what to fix. It never rewrites. |
+| 3 | `tailor-resume` | Fits the baseline to one job posting |
+| 4 | `polish-bullets` | Tightens the bullets and makes them fill their lines without adding a page |
+| 5 | `cover-letter` | Writes a one-page letter from the tailored resume and the posting |
+
+For each new job, run `/build-your-resume` again with the same baseline and the new posting.
 
 ## Use in claude.ai
 
@@ -58,6 +81,8 @@ The other skills do not need any of these.
 3. Go to **Customize > Skills**, choose **Add**, then **Upload skill**, and add each ZIP file.
 4. Start a chat, attach your resume and ask for what you need.
 
+To use the guided workflow, upload all six, since `build-your-resume` runs the others. Then ask Claude to "rebuild my resume". Attach `resume-template.docx` to the chat if you want the sample template.
+
 Upload `rebuild-resume` along with `polish-bullets`. The line checker lives inside `rebuild-resume`, and `polish-bullets` borrows it. Without it, `polish-bullets` can only check the layout by eye.
 
 ## Examples
@@ -69,6 +94,11 @@ The [examples](examples) folder has files to try before you use your own:
 - [sample-job-posting.md](examples/sample-job-posting.md): a posting from a made-up company
 
 The sample resume has problems on purpose, such as a vague bullet, a bullet that runs too long and a claim that does not match the dates. See if `hr-review` finds them.
+
+**build-your-resume**
+> /build-your-resume rebuild my resume
+
+You get a few questions, a route, and then each step in turn, ending with a finished resume in the chat and the offer of a cover letter.
 
 **rebuild-resume**
 > Here are my resumes from 2023 and 2025, plus notes on my new job. Merge them into one baseline on resume-template.docx.

@@ -2,6 +2,11 @@
 
 This project follows [Semantic Versioning](https://semver.org).
 
+## 0.2.0 - 2026-12-30
+
+- `build-your-resume`: a guided workflow, started with `/build-your-resume`. It asks a few questions, picks a path, runs the other skills in order, shows the finished files in the chat and offers a cover letter.
+- `rebuild-resume`: can use the sample template, and now leaves start-to-finish requests to `build-your-resume`
+
 ## 0.1.0 - 2026-12-30
 
 First release.
