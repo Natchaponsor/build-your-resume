@@ -72,16 +72,19 @@ For each new job, run `/build-your-resume` again with the same baseline and the 
 ## Use in claude.ai
 
 1. In claude.ai, open **Settings > Capabilities** and turn on code execution and file creation. On a Team or Enterprise plan, an owner may need to allow it first.
-2. Download this repo and make one ZIP file per skill. From the repo folder:
+2. Download these six files. Do not unzip them.
+   - [build-your-resume.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/build-your-resume.zip)
+   - [rebuild-resume.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/rebuild-resume.zip)
+   - [hr-review.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/hr-review.zip)
+   - [tailor-resume.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/tailor-resume.zip)
+   - [polish-bullets.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/polish-bullets.zip)
+   - [cover-letter.zip](https://github.com/Natchaponsor/build-your-resume/releases/latest/download/cover-letter.zip)
 
-   ```bash
-   mkdir -p dist && cd skills && for s in */; do zip -r "../dist/${s%/}.zip" "$s"; done
-   ```
-
+   On a Mac, Safari may unzip downloads on its own. If you get folders instead of ZIP files, right-click each folder and choose **Compress**.
 3. Go to **Customize > Skills**, choose **Add**, then **Upload skill**, and add each ZIP file.
-4. Start a chat, attach your resume and ask for what you need.
+4. Start a chat, attach your resume and say "rebuild my resume".
 
-To use the guided workflow, upload all six, since `build-your-resume` runs the others. Then ask Claude to "rebuild my resume". Attach `resume-template.docx` to the chat if you want the sample template.
+The guided workflow needs all six, since `build-your-resume` runs the others. If you want the sample template, attach [resume-template.docx](examples/resume-template.docx) to the chat too.
 
 Upload `rebuild-resume` along with `polish-bullets`. The line checker lives inside `rebuild-resume`, and `polish-bullets` borrows it. Without it, `polish-bullets` can only check the layout by eye.
 
