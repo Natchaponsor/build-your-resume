@@ -7,39 +7,11 @@ One rule runs through all of it: **nothing is invented**. The skills reword, reo
 ## How it works
 
 ```mermaid
-flowchart TD
-    start(["Type /build-your-resume"]) --> first{"First time?"}
-    first -- Yes --> setup["Setup: upload your old resume or skip,<br/>then list your target roles"]
-    first -- No --> back["Welcome back:<br/>uses your saved setup"]
-    setup --> picks["Follow-ups: job posting?<br/>template? anything new?"]
-    back --> picks
-    picks --> bench["Step 1: Benchmark<br/>what employers ask for"]
-    bench --> merge{"Need a new<br/>baseline?"}
-    merge -- Yes --> rebuild["Step 2: Rebuild<br/>one baseline resume"]
-    rebuild --> approve["You approve the draft"]
-    approve --> review["Step 3: HR review<br/>score and fix list"]
-    merge -- No --> review
-    review --> numbers["Step 4: Numbers<br/>you answer a few questions"]
-    numbers --> posting{"Job posting?"}
-    posting -- Yes --> tailor["Step 5: Tailor<br/>to the job"]
-    posting -- No --> ats["Step 6: ATS check<br/>format and key terms"]
-    tailor --> ats
-    ats --> polish["Step 7: Polish<br/>wording and layout"]
-    polish --> final["Finished resume<br/>shown in the chat"]
-    final --> ask{"Cover letter?"}
-    ask -- Yes --> letter["Step 8: Cover letter"]
-    ask -- No --> save(["Files and log saved<br/>for next time"])
-    letter --> save
-
-    classDef you fill:#fff3d6,stroke:#b7791f,color:#3d2c00
-    classDef skill fill:#e3eefc,stroke:#2b6cb0,color:#10294d
-    classDef done fill:#e2f4e8,stroke:#2f855a,color:#12351f
-    class setup,picks,approve,numbers,first,merge,posting,ask you
-    class bench,rebuild,review,tailor,ats,polish,letter skill
-    class start,back,final,save done
+flowchart LR
+    A["<b>Rebuild</b><br/>master resume"] --> B["<b>HR review</b><br/>what's weak"] --> C["<b>Tailor</b><br/>fit to one job"] --> D["<b>Polish</b><br/>clean layout"] --> E["<b>Cover letter</b>"]
 ```
 
-Blue boxes are skills that do the work. Yellow boxes are where you answer, approve, or where your answers set the path.
+These are the main steps. The workflow also compares you to the role, helps you find real numbers, checks the format for ATS and saves your versions. See [what happens at each step](#what-happens-at-each-step).
 
 ## Quick start
 
