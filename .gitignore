@@ -1,0 +1,20 @@
+# System and editor files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Word lock files
+~$*
+
+# Keep personal resumes out of the repo. Only the fake examples belong here.
+*.docx
+*.pdf
+!examples/resume-template.docx
+!examples/sample-resume.docx
+
+# Local drafts
+drafts/
+
+# ZIP files built for claude.ai
+dist/
+*.zip

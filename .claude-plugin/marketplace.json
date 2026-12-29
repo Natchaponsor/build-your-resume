@@ -1,0 +1,15 @@
+{
+  "name": "build-your-resume",
+  "description": "Skills for building, reviewing, tailoring and polishing a resume, plus a matching cover letter.",
+  "owner": {
+    "name": "build-your-resume contributors"
+  },
+  "plugins": [
+    {
+      "name": "build-your-resume",
+      "source": "./",
+      "description": "Rebuild, review, tailor and polish a resume, then write the cover letter. Nothing invented.",
+      "category": "productivity"
+    }
+  ]
+}

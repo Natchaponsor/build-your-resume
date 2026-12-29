@@ -1,0 +1,13 @@
+{
+  "name": "build-your-resume",
+  "displayName": "Build Your Resume",
+  "version": "0.1.0",
+  "description": "Five skills for the whole resume journey: rebuild a baseline, review it like a recruiter, tailor it to a job, polish the bullets and write a cover letter. Nothing invented.",
+  "author": {
+    "name": "build-your-resume contributors"
+  },
+  "homepage": "https://github.com/Natchaponsor/build-your-resume",
+  "repository": "https://github.com/Natchaponsor/build-your-resume",
+  "license": "MIT",
+  "keywords": ["resume", "cover-letter", "job-search", "ats", "docx"]
+}
